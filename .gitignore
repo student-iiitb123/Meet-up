@@ -1,0 +1,11 @@
+# Ignore env files
+.env
+*/.env
+
+# Ignore node_modules folders (frontend & backend)
+node_modules/
+*/node_modules/
+
+# Ignore build/dist folders if you're using React or Vite
+dist/
+build/
